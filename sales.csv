@@ -1,0 +1,13 @@
+date,product,quantity,price_per_unit
+2025-01-01,Laptop,2,60000
+2025-01-01,Mouse,5,800
+2025-01-01,Keyboard,3,1500
+2025-01-02,Laptop,1,62000
+2025-01-02,Monitor,2,12000
+2025-01-02,Mouse,4,750
+2025-01-03,Headphones,3,3000
+2025-01-03,Mouse,2,850
+2025-01-03,Keyboard,1,1400
+2025-01-04,Laptop,1,61000
+2025-01-04,Monitor,1,11500
+2025-01-04,Headphones,2,2800
